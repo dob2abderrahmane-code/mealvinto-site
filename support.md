@@ -1,0 +1,34 @@
+# MealVinto Support
+
+Email: mealvintodob@gmail.com
+
+Please tell us your iPhone model, your iOS version and what you were doing. A screenshot helps. Leave out allergies and other private details unless they matter for the problem.
+
+## Food safety first
+
+- **Allergies:** recipes are filtered by listed ingredients. Always check labels, because brands differ and products change. The app does not check allergens in items you add yourself.
+- **Thermometer:** use a food thermometer for meat, poultry, seafood and eggs. When a recipe shows a temperature, cook to at least that temperature inside.
+- **AI:** recipes are created with AI help. In a test version, a recipe marked "DRAFT" or "AI-CHECKED" has not been approved yet.
+
+If you think someone is having a serious allergic reaction, call your local emergency number (911 in the US). Do not wait for an email from us.
+
+## Common questions
+
+**1. How do I change my allergies or diet?**
+Open Profile and change your choices. Your plan for this week updates right away. Always check labels, even after recipes are filtered.
+
+**2. Why is a day empty, or why do I see few recipes?**
+Your choices leave no other recipe for that day. In Profile, you can allow a longer cooking time or change other choices. The app never ignores an allergy or diet to fill a day.
+
+**3. Where do the prices come from?**
+Estimates are US average prices from the US Bureau of Labor Statistics. They are not store prices, and some foods have no estimate. To use your own price, open the Grocery List and choose Edit next to the item.
+
+**4. How do I save a copy of my data or move to a new iPhone?**
+Open Profile and choose "Save a copy of my data". The file includes your allergies and is not encrypted, so choose carefully where it goes. The app cannot read this file back in yet. There is no account and no sync. To move to a new iPhone, use an iPhone backup or Apple's device transfer, which can bring the app's data with it.
+
+**5. How do I delete everything?**
+Open Profile and choose "Delete all my data". It cannot be undone. Lists and copies you already shared, and backups of your iPhone, are not changed.
+
+## Privacy
+
+Read the [Privacy Policy](privacy-policy.md).
