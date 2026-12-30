@@ -1,3 +1,20 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MealVinto Support</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 0 auto; padding: 1rem; font: 1.0625rem/1.6 system-ui, sans-serif; overflow-wrap: break-word; }
+h1, h2 { line-height: 1.25; }
+</style>
+</head>
+<body markdown="1">
+
 # MealVinto Support
 
 Email: mealvintodob@gmail.com
@@ -32,3 +49,6 @@ Open Profile and choose "Delete all my data". It cannot be undone. Lists and cop
 ## Privacy
 
 Read the [Privacy Policy](privacy-policy.md).
+
+</body>
+</html>

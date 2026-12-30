@@ -1,3 +1,20 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MealVinto Privacy Policy</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 0 auto; padding: 1rem; font: 1.0625rem/1.6 system-ui, sans-serif; overflow-wrap: break-word; }
+h1, h2 { line-height: 1.25; }
+</style>
+</head>
+<body markdown="1">
+
 # MealVinto Privacy Policy
 
 Effective date: December 30, 2026
@@ -77,3 +94,6 @@ If the app starts to handle information differently, we will update this page an
 
 - Name: Abderrahmane Dob
 - Email: mealvintodob@gmail.com
+
+</body>
+</html>
