@@ -45,6 +45,23 @@ Open Profile and choose "Save a copy of my data". The file includes your allergi
 **5. How do I delete everything?**
 Open Profile and choose "Delete all my data". It cannot be undone. Lists and copies you already shared, and backups of your iPhone, are not changed.
 
+## Ads
+
+**6. Why are there ads?**
+They pay for the app, so every feature is free. There is one ad at the end of Home and one at the end of Browse recipes. There is no ad in your allergies, a recipe, the Grocery List or the Pantry.
+
+**7. Does Google see my allergies or meals?**
+No. The app does not send your allergies, diet, meals, plans, pantry, grocery list or searches to Google for ads. The Privacy Policy lists what Google does receive.
+
+**8. Why did my iPhone ask about tracking?**
+Google uses the device's advertising ID to limit repeated ads and to measure ads, and Apple asks for your permission first. If you say no, everything still works. You can change your answer in Settings, Privacy & Security, Tracking.
+
+**9. How do I report an ad?**
+Choose "About this ad" below the ad, then "Report an ad". It opens an email to us. A screenshot of the ad helps. You can also write to the address above.
+
+**10. How do I change my ad choices?**
+Open Profile and choose "Ad privacy choices". The button appears where a privacy law gives you this choice, for example in many US states.
+
 ## Privacy
 
 Read the [Privacy Policy](privacy-policy.md).
